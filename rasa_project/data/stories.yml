@@ -1,0 +1,32 @@
+version: "3.1"
+
+stories:
+- story: user asks about donation
+  steps:
+  - intent: ask_how_to_donate
+  - action: utter_how_to_donate
+
+- story: user asks about starting campaign
+  steps:
+  - intent: ask_how_to_start_campaign
+  - action: utter_how_to_start_campaign
+
+- story: user asks about wallet
+  steps:
+  - intent: ask_wallet
+  - action: utter_wallet
+
+- story: user asks about payment methods
+  steps:
+  - intent: ask_payment_methods
+  - action: utter_payment_methods
+
+- story: user asks about creating campaign
+  steps:
+  - intent: ask_create_campaign
+  - action: utter_create_campaign
+
+- story: user asks about documentation
+  steps:
+  - intent: ask_documentation
+  - action: utter_documentation

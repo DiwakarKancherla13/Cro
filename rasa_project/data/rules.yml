@@ -1,0 +1,63 @@
+version: "3.1"
+
+rules:
+- rule: greet
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- rule: goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: how to donate
+  steps:
+  - intent: ask_how_to_donate
+  - action: utter_how_to_donate
+
+- rule: how to start campaign
+  steps:
+  - intent: ask_how_to_start_campaign
+  - action: utter_how_to_start_campaign
+
+- rule: donation history
+  steps:
+  - intent: ask_donation_history
+  - action: utter_donation_history
+
+- rule: wallet
+  steps:
+  - intent: ask_wallet
+  - action: utter_wallet
+
+- rule: profile update
+  steps:
+  - intent: ask_profile_update
+  - action: utter_profile_update
+
+- rule: faq
+  steps:
+  - intent: ask_faq
+  - action: utter_faq
+
+- rule: payment methods
+  steps:
+  - intent: ask_payment_methods
+  - action: utter_payment_methods
+
+- rule: create campaign
+  steps:
+  - intent: ask_create_campaign
+  - action: utter_create_campaign
+
+- rule: documentation
+  steps:
+  - intent: ask_documentation
+  - action: utter_documentation
+
+# fallback if no match
+- rule: fallback
+  steps:
+  - intent: nlu_fallback
+  - action: utter_fallback

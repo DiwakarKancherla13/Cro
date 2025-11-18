@@ -1,0 +1,15 @@
+language: en
+pipeline:
+- name: WhitespaceTokenizer
+- name: RegexFeaturizer
+- name: LexicalSyntacticFeaturizer
+- name: CountVectorsFeaturizer
+- name: DIETClassifier
+  epochs: 100
+- name: EntitySynonymMapper
+- name: ResponseSelector
+policies:
+- name: RulePolicy
+- name: MemoizationPolicy
+  max_history: 5
+assistant_id: 20250912-110554-tangy-object

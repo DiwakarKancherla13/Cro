@@ -1,0 +1,90 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+    - good evening
+    - hi there
+    - hello bot
+    - hey assistant
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+    - talk to you soon
+
+- intent: ask_how_to_donate
+  examples: |
+    - How do I donate?
+    - I want to donate, how?
+    - steps to donate
+    - where can I donate?
+    - how to make a donation?
+
+- intent: ask_how_to_start_campaign
+  examples: |
+    - How do I start a campaign?
+    - I want to raise funds, how?
+    - Can I start my own campaign?
+    - steps to start a fundraising campaign
+
+- intent: ask_donation_history
+  examples: |
+    - Can I see my donations?
+    - Where can I find my donation history?
+    - My donations
+    - What did I donate before?
+
+- intent: ask_wallet
+  examples: |
+    - How does the wallet work?
+    - What is my wallet balance?
+    - How can I add money to my wallet?
+    - Can I see wallet transactions?
+
+- intent: ask_profile_update
+  examples: |
+    - How do I update my profile?
+    - Can I change my name?
+    - How to change my profile picture?
+    - Update my account details
+
+- intent: ask_faq
+  examples: |
+    - What are the fees?
+    - How do refunds work?
+    - Is there a donation receipt?
+    - Can I cancel my donation?
+    - How secure is my payment?
+    - Do NGOs need verification?
+    - How do I know if an NGO is verified?
+
+- intent: ask_payment_methods
+  examples: |
+    - how to make payment?
+    - what payment methods are supported?
+    - can I pay using UPI?
+    - payment options?
+
+- intent: ask_create_campaign
+  examples: |
+    - how to create campaign?
+    - I want to start a campaign
+    - can I create a fundraising campaign?
+    - create new campaign
+
+- intent: ask_documentation
+  examples: |
+    - Where can I find documentation?
+    - Do you have user guide?
+    - Can I see all details?
+    - Where is the manual?
+    - I want to read all about donations and campaigns
+    - documentation please
+    - show me the docs

@@ -1,0 +1,53 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_how_to_donate
+  - ask_how_to_start_campaign
+  - ask_donation_history
+  - ask_wallet
+  - ask_profile_update
+  - ask_faq
+  - ask_payment_methods
+  - ask_create_campaign
+  - ask_documentation
+
+responses:
+  utter_greet:
+    - text: "Hello! 👋 How can I help you today?"
+    - text: "Hi there! 😊 What would you like to know about donations or campaigns?"
+
+  utter_goodbye:
+    - text: "Goodbye! Have a great day. 😊"
+    - text: "See you soon! Take care."
+
+  utter_how_to_donate:
+    - text: "You can donate by selecting a campaign and clicking the 'Donate' button. Payment can be made using UPI, card, or net banking."
+
+  utter_how_to_start_campaign:
+    - text: "To start a campaign, register as an NGO and go to 'Start a Campaign'. Fill in your campaign details and submit. 🚀 Or visit https://crowdfund.com/start"
+
+  utter_donation_history:
+    - text: "You can view your donation history under the 'My Donations' section after logging in."
+
+  utter_wallet:
+    - text: "Your wallet allows you to add money and use it for donations. You can also view your transaction history under 'My Wallet'."
+
+  utter_profile_update:
+    - text: "You can update your name and profile picture in the 'Profile' section of your account."
+
+  utter_faq:
+    - text: "Here are some common FAQs:\n\n- Fees vary depending on the campaign.\n- Refunds are possible for failed transactions.\n- Receipts are emailed after each donation.\n- Verified NGOs are marked with a ✅ badge.\n- Payments are secured with encryption."
+
+  utter_payment_methods:
+    - text: "We support payments via UPI, debit/credit card, and net banking. 💳 You can find more details at https://crowdfund.com/payment"
+
+  utter_create_campaign:
+    - text: "To create a campaign, go to https://crowdfund.com/start and fill in your details. 🚀"
+
+  utter_documentation:
+    - text: "For complete documentation and details, please visit our website 👉 https://crowdfund.com"
+
+  utter_fallback:
+    - text: "Sorry, I didn’t understand that. 🤔 Please try again or visit https://crowdfund.com/help for more info."

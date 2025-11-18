@@ -1,0 +1,225 @@
+.chat-widget {
+  position: fixed;
+  width: 350px;
+  height: 440px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 34px rgba(0,0,0,0.40);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 999;
+  transform: translateY(50px);
+  opacity: 0;
+  transition: all 0.35s ease;
+}
+
+.chat-widget.open {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.chat-widget.dark {
+  background: #21232b;
+  color: #f3f5fc;
+}
+
+.chat-header {
+  background: linear-gradient(120deg, #1976d2, #2196f3 75%);
+  color: #fff;
+  padding: 14px 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bot-avatar {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 22px;
+}
+
+.theme-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+  margin-right: 8px;
+  cursor: pointer;
+  outline: none;
+  transition: color 0.2s;
+}
+
+.theme-btn:hover {
+  color: gold;
+}
+
+.chat-header button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 21px;
+  cursor: pointer;
+  margin-left: 3px;
+  transition: color 0.3s;
+}
+.chat-header button:hover {
+  color: #ff5252;
+}
+
+.chat-box {
+  flex: 1;
+  padding: 14px 16px 0 16px;
+  overflow-y: auto;
+  background: #f6f6f9;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-widget.dark .chat-box {
+  background: #1e1e26;
+}
+
+.user-msg {
+  background: linear-gradient(120deg, #1976d2 65%, #2196f3 100%);
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 18px 18px 0 18px;
+  margin: 9px 0;
+  max-width: 70%;
+  align-self: flex-end;
+  box-shadow: 0 2px 8px rgba(33,150,243,0.21);
+  font-size: 15px;
+}
+
+.bot-msg {
+  background: #f3f5fc;
+  color: #262c47;
+  padding: 8px 14px;
+  border-radius: 18px 18px 18px 0;
+  margin: 9px 0;
+  max-width: 70%;
+  align-self: flex-start;
+  box-shadow: 0 2px 10px rgba(80, 80, 80, 0.13);
+  font-size: 15px;
+}
+
+.chat-widget.dark .bot-msg {
+  background: #232338;
+  color: #f3f5fc;
+  box-shadow: 0 2px 10px rgba(11,11,16,0.30);
+}
+
+.bot-typing {
+  display: flex;
+  align-items: center;
+  color: #888;
+  padding: 4px 8px;
+  font-size: 14px;
+}
+
+.bot-typing .dot {
+  background-color: #6495ed;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin: 0 2px;
+  animation: bounce 1.2s infinite;
+}
+.bot-typing .dot:nth-child(2) { animation-delay: .2s; }
+.bot-typing .dot:nth-child(3) { animation-delay: .4s; }
+
+@keyframes bounce {
+  0%,80%,100%{transform:scale(0)}40%{transform:scale(1)}
+}
+
+/* Input Area */
+.chat-input {
+  display: flex;
+  padding: 10px 14px;
+  border-top: 1px solid #eee;
+  background: #fff;
+}
+
+.chat-widget.dark .chat-input {
+  background: #232338;
+  border-top: 1px solid #272846;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #c3c6da;
+  font-size: 15px;
+  outline: none;
+  background: #f3f5fc;
+  color: #262c47;
+  transition: border-color 0.2s;
+  box-shadow: none;
+}
+
+.chat-widget.dark .chat-input input {
+  background: #1b1b23;
+  color: #f3f5fc;
+  border-color: #282a34;
+}
+
+.chat-input input:focus {
+  border-color: #2196f3;
+}
+
+/* Icon button styles */
+.chat-input button {
+  background: #2196f3;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  margin-left: 6px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(33,150,243,0.13);
+}
+
+.send-btn {
+  border: 2px solid #fff;
+}
+
+.chat-input button:hover, .send-btn:hover {
+  background: #1976d2;
+}
+
+.chat-widget.dark .chat-input button {
+  background: #272846;
+  color: #fff;
+  border: 1.5px solid #2196f3;
+}
+.chat-widget.dark .send-btn {
+  border-color: #2196f3;
+}
+
+/* Toggle Button */
+.chat-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 58px;
+  height: 58px;
+  font-size: 26px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(50, 80, 200, 0.22);
+  transition: transform 0.2s, background 0.3s;
+  z-index: 1000;
+}
+.chat-toggle:hover {
+  transform: scale(1.1);
+  background: #1976d2;
+}
